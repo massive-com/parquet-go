@@ -1,9 +1,9 @@
 module github.com/segmentio/parquet-go
 
-go 1.19
+go 1.22
 
 require (
-	github.com/andybalholm/brotli v1.0.3
+	github.com/andybalholm/brotli v1.2.7
 	github.com/google/uuid v1.3.0
 	github.com/hexops/gotextdiff v1.0.3
 	github.com/klauspost/compress v1.15.9
